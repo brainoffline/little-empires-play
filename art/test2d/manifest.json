@@ -1,0 +1,72 @@
+{
+  "format": "littleempires-art",
+  "version": 3,
+  "pack": "test2d",
+  "kind": "skin",
+  "style": "2d",
+  "pages": [
+    "unit-worker-0.png"
+  ],
+  "maskPages": [
+    "unit-worker-mask-0.png"
+  ],
+  "pageGroups": [
+    "unit-worker"
+  ],
+  "pageSizes": [
+    [
+      76,
+      51
+    ]
+  ],
+  "packSource": "dd0159e429eb",
+  "elements": [
+    {
+      "key": "unit/worker",
+      "variants": {},
+      "level": 1,
+      "style": "2d",
+      "scale": 0.5,
+      "size": [
+        64,
+        64
+      ],
+      "anchor": [
+        32,
+        54
+      ],
+      "mask": true,
+      "internal": false,
+      "source": "dea47973716a",
+      "clips": {
+        "idle": {
+          "fps": 1,
+          "mode": "loop",
+          "facings": [
+            "S"
+          ],
+          "frames": [
+            [
+              [0, 0, 0, 24, 51, 20, 7]
+            ]
+          ]
+        },
+        "walk": {
+          "fps": 6,
+          "mode": "loop",
+          "facings": [
+            "S"
+          ],
+          "frames": [
+            [
+              [0, 26, 0, 24, 51, 20, 7],
+              [0, 52, 0, 24, 51, 20, 7]
+            ]
+          ]
+        }
+      },
+      "defaultClip": "idle",
+      "group": "unit-worker"
+    }
+  ]
+}
